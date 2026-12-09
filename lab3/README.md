@@ -87,7 +87,6 @@ python main.py
 5. `05_screen_flow.png` — схема переходов между экранами;
 6. `06_game_states.png` — состояния игры.
 
-![Главное окно](docs/prototypes/01_main_window.png)
 
 ## Тестирование
 
