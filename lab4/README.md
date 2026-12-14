@@ -79,7 +79,7 @@ lab4/
 │   ├── parsing.py
 │   └── storage.py
 ├── docs/
-│   └── Отчет_ЛР4_Баязитова.docx
+│   └── Отчет_ЛР4_Баязитова.pdf
 ├── tests/
 │   ├── __init__.py
 │   ├── helpers.py
