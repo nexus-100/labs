@@ -61,22 +61,36 @@
 
 ```text
 lab4/
-├── main.py              # запуск
+├── analysis/
+│   ├── README.md
+│   ├── __init__.py
+│   ├── analyze.py
+│   └── requirements.txt
 ├── bot/
-│   ├── app.py           # создание бота, диспетчера, опрос Telegram
-│   ├── config.py        # токен и параметры из .env
-│   ├── handlers.py      # обработчики сообщений, кнопок и ошибок (aiogram)
-│   ├── keyboards.py     # меню и inline-кнопки
-│   ├── api.py           # клиент CoinGecko: курсы, топ, история, кэш
-│   ├── storage.py       # пользовательские настройки (SQLite)
-│   ├── formatting.py    # оформление сообщений
-│   ├── parsing.py       # разбор аргументов команд
-│   ├── charts.py        # график истории цены (matplotlib)
-│   └── errors.py        # исключения и тексты ошибок
-├── analysis/            # анализ данных (дополнительное задание)
-├── tests/               # unit-тесты
-├── docs/prototypes/     # прототипы интерфейса и схемы
-├── .env.example
+│   ├── __init__.py
+│   ├── api.py
+│   ├── app.py
+│   ├── charts.py
+│   ├── config.py
+│   ├── errors.py
+│   ├── formatting.py
+│   ├── handlers.py
+│   ├── keyboards.py
+│   ├── parsing.py
+│   └── storage.py
+├── docs/
+│   └── Отчет_ЛР4_Баязитова.docx
+├── tests/
+│   ├── __init__.py
+│   ├── helpers.py
+│   ├── test_analysis.py
+│   ├── test_api.py
+│   ├── test_formatting.py
+│   ├── test_misc.py
+│   └── test_storage.py
+├── .gitignore
+├── main.py
+├── README.md
 └── requirements.txt
 ```
 
