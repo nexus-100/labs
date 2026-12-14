@@ -120,8 +120,3 @@ python analysis/analyze.py
 Можно запустить и на своём CSV (столбец `date` и по столбцу на монету):
 `python analysis/analyze.py --csv файл.csv`.
 
-## Прототипы интерфейса
-
-`docs/prototypes/`: макеты диалогов бота (`01_start_price.png`,
-`02_top_history.png`, `03_settings_errors.png`), схема архитектуры
-(`04_architecture.png`) и схема обработки сообщения (`05_message_flow.png`).
